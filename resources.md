@@ -62,3 +62,12 @@
 - W3Schools: https://www.w3schools.com/
 - Python docs: https://docs.python.org/3/
 - MDN Web Docs: https://developer.mozilla.org/
+
+## Resources — 2026-11-28
+
+### Useful links for Docker Networking
+
+- GeeksforGeeks: https://www.geeksforgeeks.org/
+- freeCodeCamp: https://www.freecodecamp.org/
+- Python docs: https://docs.python.org/3/
+- W3Schools: https://www.w3schools.com/

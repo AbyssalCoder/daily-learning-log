@@ -125,3 +125,20 @@ docker run -p 3000:3000 ghcr.io/all-hands-ai/openhands
 - Creates full projects from description
 
 It's like giving an AI its own computer to work on tasks.
+
+## Aider — AI Pair Programming in Terminal
+
+### Setup
+```bash
+pip install aider-chat
+aider
+```
+
+### Features
+- Works with GPT-4, Claude, local models
+- Auto-commits changes with good messages
+- `/add` files to context
+- `/diff` to see pending changes
+- Understands git history
+
+Good for iterative development — it keeps track of conversation context.

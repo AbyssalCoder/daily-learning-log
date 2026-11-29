@@ -102,3 +102,11 @@ Topics covered today:
 - UDP
 - Docker Compose
 - Factorial
+
+
+## Update — 2026-11-29
+
+Topics covered today:
+- Fibonacci
+- Bubble Sort
+- Nginx Basics

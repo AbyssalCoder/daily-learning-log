@@ -110,3 +110,6 @@ Topics covered today:
 - Fibonacci
 - Bubble Sort
 - Nginx Basics
+
+
+<!-- updated examples -->

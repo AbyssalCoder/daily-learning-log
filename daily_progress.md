@@ -224,3 +224,18 @@ def is_armstrong(n):
 print(is_armstrong(153))  # True
 print(is_armstrong(370))  # True
 ```
+
+## Reverse a Number
+
+```python
+def reverse_number(n):
+    reversed_n = 0
+    while n > 0:
+        reversed_n = reversed_n * 10 + n % 10
+        n //= 10
+    return reversed_n
+
+print(reverse_number(12345))  # 54321
+```
+
+This uses modulus and integer division — no string conversion needed.

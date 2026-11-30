@@ -520,3 +520,14 @@ Both sides must agree on initial sequence numbers to guarantee reliable, ordered
 FIN → ACK → FIN → ACK
 
 TCP is **connection-oriented** and **reliable** — it retransmits lost segments.
+
+## Nested Loop — Multiplication Table
+
+```python
+for i in range(1, 6):
+    for j in range(1, 11):
+        print(f'{i} x {j} = {i*j}')
+    print('---')
+```
+
+Useful for practising nested iteration and formatting.

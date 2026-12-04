@@ -479,3 +479,9 @@ Workflows live in `.github/workflows/` and trigger on events.
 Went through Exception Handling concepts and examples.
 
 Need to practice this more — the edge cases tripped me up.
+
+## 2026-12-04
+
+Quick session on Git Rebase today.
+
+Need to practice this more — the edge cases tripped me up.

@@ -116,3 +116,12 @@ Topics covered today:
 
 
 <!-- snippet correction -->
+
+
+## Update — 2026-12-04
+
+Topics covered today:
+- Dictionary Practice
+- Network Monitoring
+- Selection Sort
+- String Questions

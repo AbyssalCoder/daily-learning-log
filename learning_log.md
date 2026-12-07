@@ -485,3 +485,18 @@ Need to practice this more — the edge cases tripped me up.
 Quick session on Git Rebase today.
 
 Need to practice this more — the edge cases tripped me up.
+
+## Git Basics
+
+```bash
+git init                        # Initialize repo
+git add .                       # Stage all changes
+git commit -m 'Initial commit'  # Commit
+git status                      # Check status
+git log --oneline               # Compact log
+git diff                        # Show unstaged changes
+git diff --staged               # Show staged changes
+```
+
+### Three areas
+Working Directory → Staging Area → Repository

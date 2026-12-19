@@ -563,3 +563,6 @@ docker run -p 8080:8080 my-app:1.0
 ```
 
 Each instruction creates a layer — order matters for cache efficiency.
+
+
+<!-- snippet correction -->

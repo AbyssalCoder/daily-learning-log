@@ -135,3 +135,6 @@ Topics covered today:
 Topics covered today:
 - Linear Search
 - Binary Search Basics
+
+
+<!-- snippet correction -->

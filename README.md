@@ -128,3 +128,10 @@ Topics covered today:
 
 
 <!-- fixed typo -->
+
+
+## Update — 2026-12-19
+
+Topics covered today:
+- Linear Search
+- Binary Search Basics

@@ -138,3 +138,12 @@ Topics covered today:
 
 
 <!-- snippet correction -->
+
+
+## Update — 2027-01-02
+
+Topics covered today:
+- Fibonacci
+- Python OOP Basics
+- Docker Basics
+- HTTPS
